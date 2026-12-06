@@ -14,7 +14,7 @@ One funny, specific line naming the vibe this codebase gives off — for the
 ## How it works
 
 `main.ts` (Node 22) writes the entry line to `/output/entry.txt` — one
-sentence, 129 characters, well inside the 1–199 character gate.
+sentence, 126 characters, well inside the 1–199 character gate.
 
 ```sh
 node main.ts
